@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/random-pwd-generator",
+  "branch": "main",
+  "title": "Random Password Generator",
+  "description": "Generate random passwords in the browser with a single click, ready to copy.",
+  "accent": "#1c64f2",
+  "app": "https://sairohitp.github.io/random-pwd-generator/"
+}
